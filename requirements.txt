@@ -1,6 +1,6 @@
 asgiref==3.11.1
-dj-database-url==2.3.0
-Django==6.0.5
+dj-database-url==2.2.0
+Django==4.0.10
 gunicorn==26.0.0
 packaging==26.2
 psycopg2-binary==2.9.12
